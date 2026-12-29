@@ -1,0 +1,11 @@
+Patient ID: P102
+Age: 67
+Appointment: 2026-12-30 10:30
+Token: 12
+Fee: Rs.250.0
+Payment: Pending
+Doctors stored: 2
+Doctor 1, slot 2: 10:00 - Booked
+First waiting patient: P102
+
+Exit code: 0
