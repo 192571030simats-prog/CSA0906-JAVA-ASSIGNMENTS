@@ -1,0 +1,5 @@
+Next available: Slot 2
+Next patient: Emergency - Devi
+When all slots are booked: No slot available
+
+Exit code: 0
