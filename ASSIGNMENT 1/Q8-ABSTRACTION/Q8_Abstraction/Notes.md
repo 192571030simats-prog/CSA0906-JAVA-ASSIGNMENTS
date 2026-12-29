@@ -1,0 +1,2 @@
+# Q8 Notes
+Consultation is abstract because it defines a general consultation but cannot calculate a fee without a concrete consultation type. Notifiable and Payable are interfaces because different classes can provide notification and payment behaviour. InPersonConsultation implements both interfaces. The default method supplies a common notification channel; the static method validates a payment amount.

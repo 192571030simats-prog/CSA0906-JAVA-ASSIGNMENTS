@@ -1,0 +1,7 @@
+Health-centre consultation
+Fee: Rs.500.0
+Notification: Your appointment is confirmed
+Notification channel: SMS
+Payment received: Rs.500.0
+
+Exit code: 0
