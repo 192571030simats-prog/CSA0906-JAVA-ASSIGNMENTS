@@ -1,0 +1,8 @@
+Patient: Divya, age 62
+Doctor fee: Rs.400.0
+First booking: true
+Conflicting booking: false
+Validation: Age must be between 0 and 120
+Validation: Fee cannot be negative
+
+Exit code: 0
