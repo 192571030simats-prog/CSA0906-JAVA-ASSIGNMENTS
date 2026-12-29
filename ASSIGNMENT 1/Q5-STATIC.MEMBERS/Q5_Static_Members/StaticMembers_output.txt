@@ -1,0 +1,7 @@
+Asha - Token 1
+Bala - Token 2
+Registered patients: 2
+Next token: 3
+Branch note: use a separate token counter per branch in a multi-branch system.
+
+Exit code: 0
