@@ -1,0 +1,8 @@
+Patient constructor called
+Patient constructor called
+Patient constructor called
+Arun priority = 3
+Bala priority = 2
+Chitra priority = 1
+
+Exit code: 0

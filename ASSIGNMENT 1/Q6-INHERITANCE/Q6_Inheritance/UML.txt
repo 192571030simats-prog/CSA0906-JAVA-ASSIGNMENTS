@@ -1,0 +1,13 @@
+Patient
+  ^ 
+  |---------------- WalkInPatient
+  |---------------- AppointmentPatient
+  |---------------- EmergencyPatient
+
+Patient (parent): name, age, calculatePriority()
+WalkInPatient: inherits common patient details
+AppointmentPatient: overrides calculatePriority()
+EmergencyPatient: overrides calculatePriority()
+
+Constructor order: parent constructor executes first through super(...), then child constructor.
+Design note: inheritance is suitable for the three fixed patient types in this demonstration. In a larger system, category and priority may be better represented by composition/strategy because a patient's priority can change independently of identity.
