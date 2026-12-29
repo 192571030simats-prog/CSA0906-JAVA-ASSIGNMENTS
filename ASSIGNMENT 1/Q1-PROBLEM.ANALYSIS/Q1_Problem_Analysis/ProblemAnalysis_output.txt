@@ -1,0 +1,9 @@
+Patient registered successfully
+Doctor: Dr. Kumar
+Specialization: Cardiology
+Fee: Rs.500.0
+Appointment booked successfully
+Bill Amount: Rs.500.0
+Payment Status: Paid
+
+Exit code: 0
