@@ -1,0 +1,20 @@
+REGISTERED PATIENTS
+Arun token 1
+Bala token 2
+Chitra token 3
+Appointment allocated: true
+Conflicting slot allocated: false
+QUEUE ORDER
+Chitra (priority 1)
+Bala (priority 2)
+Arun (priority 4)
+BILL
+Patient: Bala
+Consultation mode: Tele
+Base fee: Rs.500.0
+Tele-consultation charge: Rs.50
+Subsidy: 20%
+Final bill: Rs.440.00
+Daily summary: 3 patients registered; 1 appointment booked.
+
+Exit code: 0
